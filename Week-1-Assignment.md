@@ -24,3 +24,5 @@ Make an HTML page that will serve as your temporary landing page. On this page:
 		- Spotify, Pandora, Instagram, Snapchat, Pinterest, Facebook, Google Plus, Tinder (God no!) …
 
 3. Place 3 links to your favorite website
+
+4. Make sure that the website is accessible via your Storm account: (http://storm.usc.edu/~<your USC id> )  
