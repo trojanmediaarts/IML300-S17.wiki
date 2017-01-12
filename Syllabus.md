@@ -72,8 +72,6 @@ Each class session will consist of a lecture and a workshop. Lectures will typic
 
 Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
 
-## Schedule
-
 Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
 
 ### MODULE 1 / Week 1 - Week 5 / HTML & CSS
