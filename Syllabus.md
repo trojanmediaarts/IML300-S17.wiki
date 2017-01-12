@@ -6,7 +6,7 @@ IML 300: Reading and Writing the Web
 
 _Spring 2017_     
 _2 units_  
-_Mondays, January 12 - April 27, 1:00 - 2:50 PM_  
+_Thursdays, January 12 - April 27, 1:00 - 2:50 PM_  
 _SCI L105_  
   
 __Professor:__ _Dr. Rhazes Spell_  
