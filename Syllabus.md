@@ -38,15 +38,25 @@ You will accomplish these goals through lectures and exercises covering the foll
 * Conceptualizing, planning and building a small web site.
 
 
-## Grading
+## Assignments + Assessments 
 
-#### Workshops / 40% / _Due throughout semester /
+#### Assignments / 40% / _Due throughout semester_ 
 
-There will be 5 workshop assignments. Typically these assignments will begin in class during the hands-on tutorial session. You will have to complete these assignments outside of class. The purpose of the in class session is to get you started and to address any initial questions that you have.
+##### A1: Constitution  / _due week 5_
+##### A2: Street Art 1: static  / _due week 10_ 
+##### A3: Street Art 2: animated / _due week 12_ 
+##### A4: Street Art 3: jquery about / _due week 13_ 
+
 
 #### Final Coursesite / 20% / _Due Finals Week, Date TBD_
 
-You will be acquiring web authoring skills throughout the semester and you will be maintaining a course website to submit your work and practice your web skills. The __final__ design of your website will be assessed as well as the progress of your site's design.
+You will be acquiring web authoring skills throughout the semester and you will be maintaining a course website to submit your work and practice your web skills. The __final__ design of your website will be assessed as well as the progress of your site's design.  
+
+##### Snapshot 1: my first page / _week 1_
+##### Snapshot 2: my first styled page / _week 3_
+##### Snapshot 3: navigation home page / _week 4_
+##### Snapshot 4: ux design #1 / _week 7_
+##### Snapshot 5: ux design #2 / _week 9_
 
 #### Final Project / 40% / _Due Finals Week, Date TBD_
 
