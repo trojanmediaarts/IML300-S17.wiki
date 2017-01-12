@@ -40,7 +40,7 @@ You will accomplish these goals through lectures and exercises covering the foll
 
 ## Assignments + Assessments 
 
-#### Assignments / 40% / _Due throughout semester_ 
+### Assignments / 40% / _Due throughout semester_ 
 
 ##### A1: Constitution  / _due week 5_
 ##### A2: Street Art 1: static  / _due week 10_ 
@@ -48,7 +48,7 @@ You will accomplish these goals through lectures and exercises covering the foll
 ##### A4: Street Art 3: jquery about / _due week 13_ 
 
 
-#### Final Coursesite / 20% / _Due Finals Week, Date TBD_
+### Final Course site / 20% / _Due Finals Week, Date TBD_
 
 You will be acquiring web authoring skills throughout the semester and you will be maintaining a course website to submit your work and practice your web skills. The __final__ design of your website will be assessed as well as the progress of your site's design.  
 
@@ -58,11 +58,9 @@ You will be acquiring web authoring skills throughout the semester and you will 
 ##### Snapshot 4: ux design #1 / _week 7_
 ##### Snapshot 5: ux design #2 / _week 9_
 
-#### Final Project / 40% / _Due Finals Week, Date TBD_
+### Final Project / 40% / _Due Finals Week, Date TBD_
 
 For the final project you will be conceptualizing, planning, designing and building a small website. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
-
-
 
 ## Schedule 
 
