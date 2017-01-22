@@ -14,15 +14,19 @@
 
 ##2. Landing Page (version 2)
 
-Update your homepage to include the following:
+Update your homepage on Storm to include the following:
 
 1. An unordered list of 3 links that will serve as navigation. Your navigation items should include:
   * About
   * Links
-  * Assignments
+  * Assignments  
 
-2. Create a page, about.html, that contains your design dating text from assignment 1
-3. Create a page, links.html, that contains a list of your favorite websites from assignment 1
-4. Create a folder named, assignments. Inside of this folder create a file, index.html. In this file create a list of links for your weekly assignments. 
+2. Create a page, about.html, that contains your design dating text from assignment 1  
+
+3. Create a page, links.html, that contains a list of your favorite websites from assignment 1  
+
+4. Create a folder named, assignments. Inside of this folder create a file, index.html. In this file create a list of links for your weekly assignments.   
+
+5. Create a screenshot of your completed homepage. Store the image in your images/homepages directory.
 
 _Make sure that everything works on Storm_
