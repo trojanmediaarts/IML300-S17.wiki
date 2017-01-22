@@ -11,3 +11,6 @@
 * [[Week 1 Notes]]  
 * [[Assignment | Week 1 Assignment]]
 * [Resources](https://github.com/trojanmediaarts/IML300-S17/wiki/Resources#week-1)
+
+*Week 2*
+* [[Assignment | Week 2 Assignment]]
