@@ -16,7 +16,6 @@ Your final entry should look like this:
 ```
 
 
-
 ---
    
 ### Haley  
@@ -84,6 +83,8 @@ Your final entry should look like this:
 ```
 * #DAC4EC
 ```
+### Kristian
 
+     * #2f4f4f
 
 ---
