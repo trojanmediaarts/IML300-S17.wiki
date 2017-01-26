@@ -15,6 +15,8 @@ Your final entry should look like this:
      * your color
 ```
 
+
+
 ---
    
 ### haley  
@@ -36,4 +38,11 @@ Your final entry should look like this:
 
 ```
 #CCC  
+```
+
+### Paula
+
+```
+* #21b79e
+
 ```
