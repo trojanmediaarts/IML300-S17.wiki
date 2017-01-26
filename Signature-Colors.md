@@ -85,6 +85,14 @@ Your final entry should look like this:
 ```
 ### Kristian
 
-     * #2F4F4F
+     * #2f4f4f
+
+---
+
+###Elyse
+
+```
+*#AF4967
+```
 
 ---
