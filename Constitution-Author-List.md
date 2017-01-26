@@ -55,7 +55,7 @@
 ---
 
 #### section title
-* http://storm.usc.edu/~<your id>/assignments/week3.html 
+* http://storm.usc.edu/~gchiou/assignments/constitution.html 
 * author: georgina  
 
 [[your Constitution text | georgina-constitution]]
