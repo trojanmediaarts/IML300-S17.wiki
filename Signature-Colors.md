@@ -53,7 +53,7 @@ Your final entry should look like this:
 
 ### Kyra  
 ```
-  * #6465bc
+  * #8183ef
 ```
 
 ---
