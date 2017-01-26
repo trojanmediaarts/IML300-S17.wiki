@@ -103,3 +103,11 @@ Your final entry should look like this:
 * #4286f4
 
 ```
+
+###Kali
+
+```
+
+* #00008B
+
+```
