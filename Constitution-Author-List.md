@@ -79,6 +79,14 @@
 ---
 
 #### section title  
+* http://storm.usc.edu/~<your id>/IML300/assignments/constitution.html 
+* author: lee  
+
+[[your Constitution text | lee-constitution]]
+
+---
+
+#### section title  
 * http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html  
 * author: carey  
 
@@ -139,14 +147,6 @@
 * author: akshay  
 
 [[your Constitution text | akshay-constitution]]
-
----
-
-#### section title  
-* http://storm.usc.edu/~<your id>/IML300/assignments/constitution.html 
-* author: lee  
-
-[[your Constitution text | lee-constitution]]
 
 ---
 
