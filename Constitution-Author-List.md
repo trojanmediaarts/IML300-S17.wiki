@@ -7,7 +7,7 @@
 ---
 
 #### section title
-* _http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html_  
+* _http://storm.usc.edu/~nblue/iml300/assignments/constitution.html_  
 * author: nicole  
 
 [[your Constitution text | nicole-constitution]]
