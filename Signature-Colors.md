@@ -34,6 +34,14 @@ Your final entry should look like this:
 
 ---
 
+### Lee
+
+```
+  * #1bb500
+```
+
+---
+
 ### Luke
 
 ```
