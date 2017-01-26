@@ -1,157 +1,157 @@
-#### Article 1, Sections 1 & 2  
+#### section title
 * _http://storm.usc.edu/~bainsaar/iml300/assignments/constitution.html_  
-* author: Tatiana  
+* author: luke  
 
-[[your Constitution text | tatiana-constitution]]
+[[your Constitution text | luke-constitution]]
 
 ---
 
-#### Article 1, Sections 3 & 4  
+#### section title
 * _http://storm.usc.edu/~davisavi/iml300/assignments/constitution.html_  
-* author: Davis  
+* author: nicole  
 
-[[your Constitution text | davis-constitution]]
+[[your Constitution text | nicole-constitution]]
 
 ---
 
-#### Article 1, Sections 5 & 6
+#### section title
 * _http://storm.usc.edu/~brimble/iml300/assignments/constitution_markup.html_  
-* author: Noelle  
+* author: amber  
 
-[[your Constitution text | noelle-constitution]]
+[[your Constitution text | amber-constitution]]
 
 ---
 
-#### Article 1, Sections 7 & 8  
+#### section title
 * _http://storm.usc.edu/~cenicola/iml300/assignments/constitution.html_  
-* author: Ryan  
+* author: haley  
+
+[[your Constitution text | haley-constitution]]
+
+---
+
+#### section title
+* _http://storm.usc.edu/~morganch/iml300/assignments/constitution.html_  
+* author: kyra  
+
+[[your Constitution text | kyra-constitution]]
+
+---
+
+#### section title
+* http://storm.usc.edu/~jamestgi/iml300/assignments/constitution.html  
+* author: ryan  
 
 [[your Constitution text | ryan-constitution]]
 
 ---
 
-#### Article 1, Section 9 & 10  
-* _http://storm.usc.edu/~morganch/iml300/assignments/constitution.html_  
-* author: Morgan  
-
-[[your Constitution text | morgan-constitution]]
-
----
-
-#### Article 2, Section 1 
-* http://storm.usc.edu/~jamestgi/iml300/assignments/constitution.html  
-* author: Tucker  
-
-[[your Constitution text | tucker-constitution]]
-
----
-
-#### Article 2, Section 2 and 3 
+#### section title
 * http://storm.usc.edu/~paxtonha/assignments/week3.html 
-* author: Paxton  
+* author: georgina  
 
-[[your Constitution text | paxton-constitution]]
+[[your Constitution text | georgina-constitution]]
 
 ---
 
-#### Article 2 continued, Article 3  
+#### section title
 * http://storm.usc.edu/~lilyhoan/iml300/assignments/constitution.html 
-* author: Lily  
+* author: kristian  
 
-[[your Constitution text | lily-constitution]]
+[[your Constitution text | kristian-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~ejoung/iml300/assignments/constitution.html  
-* author: Audrey  
+* author: carey  
 
-[[your Constitution text | audrey-constitution]]
+[[your Constitution text | carey-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~janineki/iml300/assignments/constitution.html
-* author: Janine  
+* author: lewis  
 
-[[your Constitution text | janine-constitution]]
+[[your Constitution text | lewis-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~yang477/iml300/assignments/constitution.html 
-* author: Yang  
+* author: kraig  
 
-[[your Constitution text | yang-constitution]]
+[[your Constitution text | kraig-constitution]]
 
 ---
 
-#### Amendment 5  
+#### section title
 * [section](http://storm.usc.edu/~amalamud/iml300/assignments/constitution.html)  
-* author: Alison  
+* author: sylvie  
 
-[[your Constitution text | alison-constitution]]
+[[your Constitution text | sylvie-constitution]]
 
 ---
 
 #### section title  
 * _url to your section_  
-* author: Zoe  
+* author: tiffany  
 
-[[your Constitution text | zoe-constitution]]
+[[your Constitution text | tiffany-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~matlosz/iml300/assignments/constitution.html
-* author: Alyssa  
+* author: paulina  
 
-[[your Constitution text | alyssa-constitution]]
+[[your Constitution text | paulina-constitution]]
 
 ---
 
-#### Amendment 15, 16, 17 
+#### section title
 * http://storm.usc.edu/~audeyshe/iml300/assignments/constitution.html 
-* author: Audey  
+* author: mara  
 
-[[your Constitution text | audey-constitution]]
+[[your Constitution text | mara-constitution]]
 
 ---
 
-#### Amendment 18 - 20
+#### section title
 * http://storm.usc.edu/~mtellez/iml300/assignments/constitution/index.html 
-* author: Maya  
+* author: akshay  
 
-[[your Constitution text | maya-constitution]]
+[[your Constitution text | akshay-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~mdvasque/iml300/assignments/constitution.html
-* author: Mark  
+* author: kali  
 
-[[your Constitution text | mark-constitution]]
+[[your Constitution text | kali-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~verdader/IML300/assignments/constitution.html 
-* author: Amanda  
+* author: lee  
 
-[[your Constitution text | amanda-constitution]]
+[[your Constitution text | lee-constitution]]
 
 ---
 
 #### section title  
 * http://storm.usc.edu/~whangmic/iml300/assignments/constitution.html
-* author: Michelle  
+* author: paula  
 
-[[your Constitution text | michelle-constitution]]
+[[your Constitution text | paula-constitution]]
 
 ---
 
-#### Amendment 26  
+#### section title  
 * http://storm.usc.edu/~rspell/assignments/constitution.html  
-* author: trojanmediaarts  
+* author: elyse  
 
-[[your Constitution text | trojanmediaarts-constitution]]
+[[your Constitution text | elyse-constitution]]
