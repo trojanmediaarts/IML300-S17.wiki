@@ -71,7 +71,7 @@
 ---
 
 #### section title
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html 
+* http://storm.usc.edu/~kristihc/iml300/assignments/constitution.html 
 * author: kristian  
 
 [[your Constitution text | kristian-constitution]]
