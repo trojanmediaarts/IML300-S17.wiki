@@ -15,7 +15,9 @@ Your final entry should look like this:
      * your color
 ```
 
+### kristian
 
+     * #2f4f4f
 
 ---
    
