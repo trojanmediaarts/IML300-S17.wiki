@@ -15,7 +15,7 @@
 ---
 
 #### section title
-* _http://storm.usc.edu/~<your id>/iml300/assignments/constitution_markup.html_  
+* _http://storm.usc.edu/~abragdon/iml300/assignments/constitution.html_  
 * author: amber  
 
 [[your Constitution text | amber-constitution]]
