@@ -137,4 +137,4 @@ Your final entry should look like this:
 
 ```
 
-* #f2ffoo
+* #f2ff00
