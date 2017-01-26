@@ -50,12 +50,10 @@ Your final entry should look like this:
 ```
 #7DEFE3  
 ```
----
 
-### Georgina
-
+### Kyra  
 ```
-* #a00b0b
+  * #6465bc
 ```
 
 ---
