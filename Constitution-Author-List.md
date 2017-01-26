@@ -62,6 +62,14 @@
 
 ---
 
+#### section title  
+* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html
+* author: kali  
+
+[[your Constitution text | kali-constitution]]
+
+---
+
 #### section title
 * http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html 
 * author: kristian  
@@ -131,14 +139,6 @@
 * author: akshay  
 
 [[your Constitution text | akshay-constitution]]
-
----
-
-#### section title  
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html
-* author: kali  
-
-[[your Constitution text | kali-constitution]]
 
 ---
 
