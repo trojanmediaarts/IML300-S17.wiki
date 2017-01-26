@@ -19,7 +19,7 @@ Your final entry should look like this:
 
 ---
    
-### haley  
+### Haley  
 ```
   * #e2f7fd
 ```
@@ -30,14 +30,6 @@ Your final entry should look like this:
 
 ```
 #CCC  
-```
-
----
-
-### Lee
-
-```
-  * #1bb500
 ```
 
 ---
