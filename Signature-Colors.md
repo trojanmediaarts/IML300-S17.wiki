@@ -92,7 +92,7 @@ Your final entry should look like this:
 ###Elyse
 
 ```
-*#AF4967
+* #AF4967
 ```
 
 ---
