@@ -138,9 +138,9 @@ Your final entry should look like this:
 ```
 
 * #f2ff00
-
+```
 ### Ryan 
 
 ```
-#ffe0f5
+* #ffe0f5
 ```
