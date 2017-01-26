@@ -31,7 +31,7 @@
 ---
 
 #### section title  
-* http://storm.usc.edu/~anniey/assignments/constitution.html  
+* http://storm.usc.edu/~anniey/iml300/assignments/constitution.html  
 * author: annie  
 
 [[your Constitution text | annie-constitution]]
