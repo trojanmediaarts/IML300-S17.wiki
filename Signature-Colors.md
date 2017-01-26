@@ -15,9 +15,7 @@ Your final entry should look like this:
      * your color
 ```
 
-### kristian
 
-     * #2f4f4f
 
 ---
    
@@ -39,7 +37,8 @@ Your final entry should look like this:
 ### Luke
 
 ```
-#CCC  
+* #d2d4d8 
+
 ```
 
 ### Paula
