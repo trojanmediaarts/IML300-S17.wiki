@@ -111,7 +111,7 @@
 ---
 
 #### section title
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html  
+* http://storm.usc.edu/~howton/iml300/assignments/constitution.html  
 * author: sylvie  
 
 [[your Constitution text | sylvie-constitution]]
