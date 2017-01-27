@@ -79,7 +79,7 @@
 ---
 
 #### section title  
-* http://storm.usc.edu/~<your id>/IML300/assignments/constitution.html 
+* http://storm.usc.edu/~leethibo/IML300/assignments/constitution.html 
 * author: lee  
 
 [[your Constitution text | lee-constitution]]
