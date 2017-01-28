@@ -148,9 +148,10 @@ Your final entry should look like this:
 ```
 * #F3A8BC
 
+```
 ### Sylvie
 
 ```
-* #d2d4d8 
+* #C6E5D9 
 
 ```
