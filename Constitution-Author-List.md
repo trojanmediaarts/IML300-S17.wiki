@@ -134,8 +134,8 @@
 
 ---
 
-#### section title
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html 
+#### Amendment 15,16 and 17
+* http://storm.usc.edu/~mpleasure/iml300/assignments/constitution.html 
 * author: mara  
 
 [[your Constitution text | mara-constitution]]
