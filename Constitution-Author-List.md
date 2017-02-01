@@ -38,7 +38,7 @@
 
 ---
 
-#### section title
+#### Article 1, continued
 * _http://storm.usc.edu/~kyrabrow/iml300/assignments/constitution.html_  
 * author: kyra  
 
