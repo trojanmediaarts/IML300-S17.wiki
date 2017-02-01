@@ -39,7 +39,7 @@
 ---
 
 #### section title
-* _http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html_  
+* _http://storm.usc.edu/~kyrabrow/iml300/assignments/constitution.html_  
 * author: kyra  
 
 [[your Constitution text | kyra-constitution]]
