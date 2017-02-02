@@ -127,7 +127,7 @@
 ---
 
 #### section title  
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html
+* http://storm.usc.edu/~pordaz/iml300/assignments/constitution.html
 * author: paulina  
 
 [[your Constitution text | paulina-constitution]]
