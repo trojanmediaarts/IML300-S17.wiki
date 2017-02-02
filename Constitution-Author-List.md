@@ -143,7 +143,7 @@
 ---
 
 #### section title
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution/index.html 
+* http://storm.usc.edu/~ravia/iml300/assignments/constitution/index.html 
 * author: akshay  
 
 [[your Constitution text | akshay-constitution]]
