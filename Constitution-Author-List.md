@@ -1,4 +1,4 @@
-#### section title
+#### Article II, Section 2
 * _http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html_  
 * author: luke  
 
