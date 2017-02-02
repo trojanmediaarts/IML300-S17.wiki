@@ -1,12 +1,38 @@
-Amendment 26
-1. The right of citizens of the United States, who are eighteen years of age or
-older, to vote shall not be denied or abridged by the United States or by any
-State on account of age.
+New Hampshire:
+Josiah Bartlett, William Whipple, Matthew Thornton
 
-2. The Congress shall have power to enforce this article by appropriate
-legislation.
+Massachusetts:
+John Hancock, Samuel Adams, John Adams, Robert Treat Paine, Elbridge Gerry
 
-Amendment 27
-No law, varying the compensation for the services of the Senators and
-Representatives, shall take effect, until an election of Representatives shall
-have intervened.
+Rhode Island:
+Stephen Hopkins, William Ellery
+
+Connecticut:
+Roger Sherman, Samuel Huntington, William Williams, Oliver Wolcott
+
+New York:
+William Floyd, Philip Livingston, Francis Lewis, Lewis Morris
+
+New Jersey:
+Richard Stockton, John Witherspoon, Francis Hopkinson, John Hart, Abraham Clark
+
+Pennsylvania:
+Robert Morris, Benjamin Rush, Benjamin Franklin, John Morton, George Clymer, James Smith, George Taylor, James Wilson, George Ross
+
+Delaware:
+Caesar Rodney, George Read, Thomas McKean
+
+Maryland:
+Samuel Chase, William Paca, Thomas Stone, Charles Carroll of Carrollton
+
+Virginia:
+George Wythe, Richard Henry Lee, Thomas Jefferson, Benjamin Harrison, Thomas Nelson, Jr., Francis Lightfoot Lee, Carter Braxton
+
+North Carolina:
+William Hooper, Joseph Hewes, John Penn
+
+South Carolina:
+Edward Rutledge, Thomas Heyward, Jr., Thomas Lynch, Jr., Arthur Middleton
+
+Georgia:
+Button Gwinnett, Lyman Hall, George Walton
