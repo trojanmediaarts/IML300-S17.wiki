@@ -63,7 +63,7 @@
 ---
 
 #### section title  
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html
+* http://http://storm.usc.edu/~ktagawa/iml300/assignments/constitution.html
 * author: kali  
 
 [[your Constitution text | kali-constitution]]
