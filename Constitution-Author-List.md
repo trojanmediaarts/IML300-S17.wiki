@@ -165,3 +165,12 @@
 [[your Constitution text | elyse-constitution]]
 
 ---
+
+#### section title  
+* http://storm.usc.edu/~bnmcinto/iml300/assignments/constitution.html  
+* author: brynn  
+
+[[your Constitution text | brynn-constitution]]
+
+
+---
