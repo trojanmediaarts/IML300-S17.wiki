@@ -103,7 +103,7 @@
 ---
 
 #### section title  
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html 
+* http://storm.usc.edu/~kraigfuj/iml300/assignments/constitution.html
 * author: kraig  
 
 [[your Constitution text | kraig-constitution]]
