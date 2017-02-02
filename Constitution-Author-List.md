@@ -172,5 +172,12 @@
 
 [[your Constitution text | brynn-constitution]]
 
+---
+
+#### Declaration of Independence Authors
+* http://storm.usc.edu/~rspell/iml300/assignments/constitution.html  
+* author: trojanmediaarts  
+
+[[your Constitution text | trojanmediaarts-constitution]]
 
 ---
