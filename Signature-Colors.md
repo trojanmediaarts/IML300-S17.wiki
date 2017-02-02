@@ -74,8 +74,6 @@ Your final entry should look like this:
 ### Kraig
 ```
 #F8F8FF
----
-
 
 ```
 ### Mara
