@@ -159,7 +159,7 @@
 ---
 
 #### section title  
-* http://storm.usc.edu/~<your id>/assignments/constitution.html  
+* http://storm.usc.edu/~elysewan/iml300/assignments/constitution.html  
 * author: elyse  
 
 [[your Constitution text | elyse-constitution]]
