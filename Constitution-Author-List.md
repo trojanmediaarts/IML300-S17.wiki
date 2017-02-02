@@ -55,7 +55,7 @@
 ---
 
 #### Article II, Section 2
-* http://storm.usc.edu/~gchiou/assignments/constitution.html 
+* http://storm.usc.edu/~gchiou/iml300/assignments/constitution.html 
 * author: georgina  
 
 [[your Constitution text | georgina-constitution]]
