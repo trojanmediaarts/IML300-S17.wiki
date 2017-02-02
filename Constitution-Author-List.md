@@ -47,7 +47,7 @@
 ---
 
 #### section title
-* http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html  
+* http://storm.usc.edu/~rpchavez/iml300/assignments/constitution.html  
 * author: ryan  
 
 [[your Constitution text | ryan-constitution]]
