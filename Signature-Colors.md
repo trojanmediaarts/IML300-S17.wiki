@@ -71,6 +71,9 @@ Your final entry should look like this:
   * #8183ef
 ```
 
+### Kraig
+```
+#F8F8FF
 ---
 
 
