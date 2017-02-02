@@ -1,4 +1,4 @@
-#### Article II, Section 2
+#### section title
 * _http://storm.usc.edu/~<your id>/iml300/assignments/constitution.html_  
 * author: luke  
 
@@ -54,7 +54,7 @@
 
 ---
 
-#### section title
+#### Article II, Section 2
 * http://storm.usc.edu/~gchiou/assignments/constitution.html 
 * author: georgina  
 
