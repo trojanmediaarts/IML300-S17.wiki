@@ -1,5 +1,6 @@
 ## 1. Reading and Response
-* Read [The Web is 95% Typography]()  
+* Read [The Web is 95% Typography](https://ia.net/topics/the-web-is-all-about-typography-period/)
+* Read [Reactions to The Web is 95% Typography](https://ia.net/topics/webdesign-is-95-typography-partii/)  
 
 _Use the suggestions in the article to guide your design in the assignments and the rest of your web development career (said with a very dramatic voice)._. 
 
@@ -12,12 +13,7 @@ _Use the suggestions in the article to guide your design in the assignments and 
 
 For each of the examples make a screenshot and write a short description of why you made that particular selection.
 
-## 2. Navigation Bar
-
-* Google Fonts, plus your signature color field, plus navigation bar
-
-## 3. Signature Color
-
+## 2. Signature Color
 
 ### Home Page 3 revision 3
 
@@ -48,5 +44,4 @@ Add color Field Div ( try to control the positioning...i.e. don’t just stick i
 3. Add text naming your signature color and why you selected it as your signature color (you can add this where ever you would like, about page, caption on the home page, separate html page...)
 
 4. Use your color, or slight variation (saturation or brightness variation) as the color of another element on your page. 
-
 
