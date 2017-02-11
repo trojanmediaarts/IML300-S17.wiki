@@ -32,6 +32,7 @@ On your page, be thoughtful about how you arrange the color field. For instance,
 
 #### 3. Use your color, or slight variation (saturation or brightness variation) as the color of another element on your page.  
 
+---
 
 ### Nav Bar
 #### Add a navigation element to your page using the following tutorial:
