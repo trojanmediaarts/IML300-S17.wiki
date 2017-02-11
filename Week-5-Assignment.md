@@ -20,12 +20,16 @@ For each of the examples make a screenshot and write a short description of why 
 * **BEFORE YOU MAKE ANY CHANGES** take a screenshot of your homepage and store it in:  
  `iml300/images/homepages/`  
 
-Add color Field Div ( try to control the positioning...i.e. don’t just stick it on the page )
+### Add a color field div element. ( try to control the positioning...i.e. don’t just stick it on the page )
 
 1. Create a new landing page for your website that has a "color field" painting of your signature color. 
    * this can be any size and shape that you wish BUT...the entire page background can **not** be your color.
 
-2. Add a navigation element to your page using the following tutorial:
+2. Add text naming your signature color and why you selected it as your signature color (you can add this where ever you would like, about page, caption on the home page, separate html page...). 
+
+3. Use your color, or slight variation (saturation or brightness variation) as the color of another element on your page.  
+
+4. Add a navigation element to your page using the following tutorial:
    * [CSS Navbar Demo](http://www.w3schools.com/css/css_navbar.asp)
    * Write a short description of your navigation bar design process as an html file. Include: 
       * What did you do? 
@@ -41,7 +45,4 @@ Add color Field Div ( try to control the positioning...i.e. don’t just stick i
                Change y to get different results.)
         -->
 ```
-3. Add text naming your signature color and why you selected it as your signature color (you can add this where ever you would like, about page, caption on the home page, separate html page...)
-
-4. Use your color, or slight variation (saturation or brightness variation) as the color of another element on your page. 
 
