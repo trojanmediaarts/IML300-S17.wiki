@@ -23,7 +23,9 @@ For each of the examples make a screenshot and write a short description of why 
 ### Add a color field div element. ( try to control the positioning...i.e. don’t just stick it on the page )
 
 1. Create a new landing page for your website that has a "color field" painting of your signature color. 
-   * this can be any size and shape that you wish BUT...the entire page background can **not** be your color.
+   * this can be any size and shape that you wish BUT...the entire page background can **not** be your color.  
+
+If this is unclear then look at the [course home page]( http://storm.usc.edu/~rspell/iml300/) which has been updated with your signature colors. The home page is simply a grid of color patches, i.e. color fields. Do a similar thing on your home page with only your signature color. Be thoughtful about how you arrange the color field. How is the color field composed with the other elements of your page, i.e. the Nav Bar (see below).
 
 2. Add text naming your signature color and why you selected it as your signature color (you can add this where ever you would like, about page, caption on the home page, separate html page...). 
 
@@ -45,4 +47,3 @@ For each of the examples make a screenshot and write a short description of why 
                Change y to get different results.)
         -->
 ```
-
