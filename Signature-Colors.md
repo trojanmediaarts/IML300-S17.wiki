@@ -160,6 +160,5 @@ Your final entry should look like this:
 ### Carey
 
 ```
-* #384a68
----
+* #5F5F81
 
