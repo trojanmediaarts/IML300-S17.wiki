@@ -159,5 +159,6 @@ Your final entry should look like this:
 ```
 ### Carey
 
+```
 * #5F5F81
 
