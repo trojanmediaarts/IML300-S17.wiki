@@ -1,3 +1,5 @@
+**This assignment is due on March 9th in class.**
+
 ## Reading
 
 1. [How We Really Use the Web](https://www.dropbox.com/s/grpi39vyn2dtxed/02-Dont_Make_Me_Think_A_Common_Sense_Approach_to_Web_Usability_2nd_Ed_2005.pdf?dl=0) . 
