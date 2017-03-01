@@ -23,3 +23,9 @@
 
 *Week 5*
 * [[Assignment | Week 5 Assignment]]
+
+*Week 7*
+* [[Assignment | Week 7 Assignment]]
+
+*Week 8*
+* [[Assignment | Week 8 Assignment]]
