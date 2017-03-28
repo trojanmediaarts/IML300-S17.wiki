@@ -48,15 +48,14 @@ The concert promoters (that's you) will be producing web sites to promote their 
 	* is the design consistently applied between pages and between elements
 3. poster design (5%)
 	* good design principles (layout, information hierarchy, use of typography)    
-4. concept (20%)
+4. concept (10%)
 	* the soundness of the concert line-up choices given the designer's stated concept
 	* the soundness of the venue choice
 	* the execution of the design in concert (pun intentional) with the concept
 	* the articulation of the concept in the project documentation
-5. process (20%)
+5. process (30%)
 	* demonstrates good use of design process ( iteration and exploration of ideas, background research)
 	* documents the design process
-	* good use of trello to manage your project
 	* presentation of project
 6. people's choice bonus points
 	* everyone in class will be able to attend 3 concerts. You will receive bonus points based on the number of people who choose to attend your concert.
