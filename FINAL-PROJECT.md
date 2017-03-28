@@ -83,15 +83,24 @@ What is the theme of your concert? What are you trying to convey with your selec
 
 ### deliverable 2: concert site
 
-#### website
+#### Your website should meet the following design specifications:
+
 * provide the artist line up
-* background on how and why the lineup was chosen
-* have a playlist with at least 1 sample track from each artist
-* the venue for the concert and why the venue was chosen
-* information about the venue and city
+* detail background on how and why the lineup was chosen
+* have a playlist with at least 1 sample track from each artist (this can be a link to a Spotify playlist)
+* detail the venue for the concert and why the venue was chosen. Include information about the city if this is relevant too.
 * an on-location image of the poster that you design (see poster details below)
-* an  image of your poster reduced 75% (resolution 438.5 x 620 )
+* a downloadable image of your poster reduced 75% (resolution 438.5 x 620 )
 * be stored in directory in your storm account ( ~userid/DreamConcert ).
+
+Following are design constraints:
+* You may not use HTML Templates for your site
+* You may use the W3.CSS Framework.
+* Any CSS that you use from other sources must be cited in the the comments of the CSS file.
+* You may use Javascript, however, all code that is not written by you must be cited in comments at the top of your files. 
+* You may appropriate images of the artists, venues and cities. All other visual assets must be designed by you. For example if you want a background image of divs, then that image must be designed by you (unless it is one of the images that you are allowed to appropriate, listed above)
+
+__If you have any questions about citations and using external code, PLEASE ASK__
 
 Your site should be hosted on your Storm account. Exceptions can be granted on a case-by-case basis. The site should be self-contained. This means that the entire contents of the site should be in a directory by itself. E.g (http://storm.usc.edu/~myid/DreamConcert/)   
 
